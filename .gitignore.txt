@@ -1,0 +1,11 @@
+*.md
+
+venv/**
+
+# secret : never on git hub
+
+.env
+
+.ipynb_checkpoints/
+
+data_raw/**
